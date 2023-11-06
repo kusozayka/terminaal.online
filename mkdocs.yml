@@ -1,0 +1,14 @@
+site_name: terminaal.online
+site_url: https://terminaalonline/
+theme:
+  name: material
+  language: en
+  palette:
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+plugins:
+  - awesome-nav
+  - glightbox
+  - tags:
+      tags: false
+copyright: terminaal.online
