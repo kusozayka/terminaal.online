@@ -5,8 +5,6 @@ hide: [toc, navigation]
 
 # De Blauwe Gloed
 
-![img.png](img.png){ align=right }
-
 Het was drie uur ’s middags, maar de gordijnen van Elias’ appartement waren nog steeds dicht. Een dunne streep zonlicht sneed door de kamer en onthulde stofdeeltjes die dansten boven stapels ongelezen post en lege blikjes energiedrank.
 
 Elias merkte het niet. Zijn wereld bestond uit een rechthoek van 6,1 inch.
